@@ -275,6 +275,102 @@ table.t td{padding:8px 4px;border-bottom:1px solid #F3EEE3}
 @media(max-width:900px){.approve{grid-template-columns:1fr;padding:32px}}
 footer{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
 .svg-ic{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ===== mobile & tablet refinements ===== */
+.main,.panel,.dash-grid>*,.kpi{min-width:0}
+@media(max-width:900px){.dash{grid-template-columns:minmax(0,1fr)}.dash-grid{grid-template-columns:minmax(0,1fr)}}
+[data-plant] svg{max-width:100%;height:auto}
+.t-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:900px){
+  .nav .wrap{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:0;gap:8px}
+  .nav ul{display:flex;width:100%;margin:0;overflow-x:auto;white-space:nowrap;gap:6px;padding:4px 0 10px;scrollbar-width:none}
+  .nav ul::-webkit-scrollbar{display:none}
+  .nav ul a{display:block;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:13px}
+  html{scroll-padding-top:110px}
+}
+@media(max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  section{padding:56px 0}
+  h2{font-size:26px}
+  h3{font-size:19px}
+  .lead{font-size:16px}
+  .cover{padding:36px 0 48px}
+  .cover h1{font-size:31px}
+  .cover-art{height:280px;overflow:hidden}
+  .cover-art > .p{transform:scale(.62);transform-origin:bottom center}
+  .cover-art > .p[data-plant="monstera"]{right:-12%!important}
+  .cover-art > .p[data-plant="snake"]{left:-6%!important}
+  .cover-art > .p[data-plant="flower"]{left:32%!important}
+  .meta{grid-template-columns:1fr 1fr;gap:8px}
+  .meta div{padding:10px 12px}
+  .grid-3{grid-template-columns:1fr;gap:14px;margin-top:24px}
+  .grid-4{grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+  .grid-4 .card{padding:16px}
+  .stat{font-size:28px}
+  .card{padding:18px}
+  .journey{grid-template-columns:1fr 1fr;gap:20px 10px;margin-top:28px}
+  .step .dot{width:56px;height:56px}
+  /* browser mocks */
+  .browser{margin-top:24px;border-radius:12px}
+  .browser .url{min-width:0;flex:1;margin:0 10px}
+  .site-head{padding:12px 14px;gap:10px}
+  .site-head .brand{font-size:20px}
+  .hero{padding:22px 16px 10px;gap:10px}
+  .hero h4{font-size:25px}
+  .hero p{font-size:14px}
+  .btn{padding:9px 16px;font-size:13px}
+  .hero-art{height:190px}
+  .hero-art .disc{inset:10px 10px 0}
+  .hero-art > .p{transform:scale(.72);transform-origin:bottom center}
+  .hero-art > .p[data-plant="monstera"]{right:2%!important}
+  .hero-art > .p[data-plant="cactus"]{left:2%!important}
+  .hero-art > .p[data-plant="fern"]{left:34%!important}
+  .chips{padding:0 14px 14px;flex-wrap:nowrap;overflow-x:auto}
+  .chip{white-space:nowrap}
+  .products{grid-template-columns:1fr 1fr;gap:10px;padding:6px 14px 18px}
+  .prod .img{height:120px}
+  .prod .b{padding:10px}
+  .prod h5{font-size:14px}
+  .promo{flex-direction:column;text-align:center;gap:10px;margin:0 14px 18px;padding:20px 16px}
+  .promo .btn{margin:6px 0 0}
+  .pdp{padding:16px;gap:16px}
+  .pdp .gal{height:240px}
+  .pdp .gal svg{width:200px}
+  .pdp h4{font-size:24px}
+  .care{grid-template-columns:1fr}
+  .mock-note{font-size:12px}
+  /* phones */
+  .phones{grid-template-columns:1fr;gap:34px;margin-top:28px}
+  .phone{max-width:290px}
+  /* dashboard */
+  .main{padding:14px}
+  .main-h b{font-size:18px}
+  .kpis{grid-template-columns:1fr 1fr;gap:8px}
+  .kpi b{font-size:19px}
+  table.t{min-width:440px}
+  /* requirements */
+  .req-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
+  .req-tabs button{white-space:nowrap;font-size:13px;padding:7px 14px}
+  .req table{font-size:14.5px}
+  .req th,.req td{padding:10px 10px}
+  .req td:first-child{font-size:11.5px}
+  .limits{gap:16px;margin-top:24px}
+  .lim-card{padding:20px}
+  .lim-card li{flex-direction:column;gap:2px}
+  .lim-card li b{text-align:right}
+  .two{gap:14px;margin-top:20px}
+  .list-card{padding:18px}
+  .list-card li{font-size:15px}
+  /* gantt */
+  .gantt{padding:14px 12px}
+  .g-row,.g-axis{grid-template-columns:96px 1fr;gap:8px}
+  .g-row > span{font-size:12.5px;line-height:1.4}
+  .g-axis div:last-child span{font-size:10px}
+  .g-axis div:last-child span:nth-child(even){visibility:hidden}
+  .g-ms{width:14px;height:14px;top:6px}
+  .approve{padding:26px 20px;border-radius:20px}
+}
 </style>
 </head>
 <body>
@@ -553,13 +649,13 @@ footer{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
           <div class="dash-grid">
             <div class="panel">
               <h6>آخر الطلبات</h6>
-              <table class="t">
+              <div class="t-wrap"><table class="t">
                 <tr><th>رقم</th><th>العميل</th><th>المنطقة</th><th>الإجمالي</th><th>الحالة</th></tr>
                 <tr><td class="num">#1048</td><td>منى أحمد</td><td>مدينة نصر</td><td class="num">325 ج.م</td><td><span class="st new">جديد</span></td></tr>
                 <tr><td class="num">#1047</td><td>كريم سامي</td><td>المعادي</td><td class="num">890 ج.م</td><td><span class="st conf">اتأكد</span></td></tr>
                 <tr><td class="num">#1046</td><td>سارة علي</td><td>الشيخ زايد</td><td class="num">540 ج.م</td><td><span class="st ship">في الطريق</span></td></tr>
                 <tr><td class="num">#1045</td><td>أحمد يوسف</td><td>الدقي</td><td class="num">165 ج.م</td><td><span class="st done">اتسلم</span></td></tr>
-              </table>
+              </table></div>
             </div>
             <div class="panel">
               <h6>إعدادات المساعد الذكي</h6>
