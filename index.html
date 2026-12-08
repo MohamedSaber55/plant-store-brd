@@ -276,6 +276,19 @@ table.t td{padding:8px 4px;border-bottom:1px solid #F3EEE3}
 footer{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
 .svg-ic{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
+
+.budget-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;margin-top:36px;align-items:start}
+.price-card{background:var(--forest);color:#E8F0E4;border-radius:var(--radius);padding:28px}
+.price-card small{color:#B9CDB4;font-size:14px}
+.price-card .big{font-size:48px;font-weight:700;color:#fff;line-height:1.2;margin:4px 0 6px}
+.price-card .big span{font-size:20px;font-weight:500;color:#CFE0C8}
+.price-card p{color:#C7D8BF;font-size:14px;margin-bottom:14px}
+.price-card ul{list-style:none}
+.price-card li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.12);font-size:15px}
+.price-card li span{color:#CFE0C8}
+.price-card li b{color:#fff}
+@media(max-width:900px){.budget-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.price-card{padding:20px}.price-card .big{font-size:38px}.budget-grid{margin-top:24px;gap:14px}}
 /* ===== mobile & tablet refinements ===== */
 .main,.panel,.dash-grid>*,.kpi{min-width:0}
 @media(max-width:900px){.dash{grid-template-columns:minmax(0,1fr)}.dash-grid{grid-template-columns:minmax(0,1fr)}}
@@ -385,6 +398,7 @@ footer{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
       <li><a href="#app">التطبيق</a></li>
       <li><a href="#dashboard">لوحة التحكم</a></li>
       <li><a href="#requirements">المتطلبات</a></li>
+      <li><a href="#budget">الميزانية</a></li>
       <li><a href="#plan">الخطة</a></li>
     </ul>
   </div>
@@ -820,10 +834,76 @@ footer{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
   </div>
 </section>
 
+<!-- BUDGET -->
+<section id="budget">
+  <div class="wrap">
+    <span class="eyebrow">9 · الميزانية</span>
+    <h2>تكلفة التطوير 40,000 جنيه، والتشغيل بسقف معروف</h2>
+    <p class="lead">السعر شامل التصميم والتطوير وتشغيل المنصة ونشر التطبيق على المتاجر. تكاليف التشغيل بتتدفع للشركات مباشرة وباسم صاحب المشروع.</p>
+
+    <div class="budget-grid">
+      <div class="req on" style="margin-top:0"><table>
+        <tr><th>البند</th><th style="text-align:left">السعر (جنيه)</th></tr>
+        <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">الخادم وقاعدة البيانات والمساعد الذكي</td><td class="num" style="text-align:left">19,500</td></tr>
+        <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">تطبيق الموبايل (Android وiOS)</td><td class="num" style="text-align:left">16,500</td></tr>
+        <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">الموقع (عربي وإنجليزي)</td><td class="num" style="text-align:left">10,500</td></tr>
+        <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">لوحة التحكم</td><td class="num" style="text-align:left">10,500</td></tr>
+        <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">التصميم</td><td class="num" style="text-align:left">7,000</td></tr>
+        <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">الاختبار والنشر على المتاجر</td><td class="num" style="text-align:left">6,000</td></tr>
+        <tr><td style="font-family:inherit;font-size:15px;color:var(--muted);white-space:normal;direction:rtl">الإجمالي</td><td class="num" style="text-align:left;color:var(--muted);text-decoration:line-through">70,000</td></tr>
+        <tr><td style="font-family:inherit;font-size:15px;color:var(--leaf);font-weight:600;white-space:normal;direction:rtl">خصم خاص</td><td class="num" style="text-align:left;color:var(--leaf);font-weight:600">−30,000</td></tr>
+      </table></div>
+      <div class="price-card">
+        <small>السعر النهائي</small>
+        <div class="big num">40,000 <span>جنيه</span></div>
+        <p>الخصم ساري بشرط الالتزام بجدول الدفعات.</p>
+        <ul>
+          <li><span>عند التعاقد</span><b class="num">12,000</b></li>
+          <li><span>تسليم الموقع ولوحة التحكم</span><b class="num">12,000</b></li>
+          <li><span>نشر التطبيق على المتاجر</span><b class="num">12,000</b></li>
+          <li><span>بعد شهر الضمان</span><b class="num">4,000</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top:48px">تكاليف التشغيل في السنة الأولى</h3>
+    <p class="lead" style="font-size:16px">تقديرية بسعر 54 جنيه للدولار، وبتتدفع لمقدمي الخدمات مباشرة.</p>
+    <div class="req on"><table>
+      <tr><th>البند</th><th>السعر</th><th>السنة الأولى (جنيه)</th></tr>
+      <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">سيرفر Hostinger VPS</td><td>8.79 دولار/شهر</td><td class="num">5,700</td></tr>
+      <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">حساب Apple Developer</td><td>99 دولار/سنة</td><td class="num">5,350</td></tr>
+      <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">حساب Google Play</td><td>25 دولار مرة واحدة</td><td class="num">1,350</td></tr>
+      <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">الدومين</td><td>لمدة 3 سنين</td><td class="num">2,100</td></tr>
+      <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:500;white-space:normal;direction:rtl">المساعد الذكي</td><td>حسب الاستخدام، بسقف 25 دولار/شهر</td><td class="num">حتى 16,200</td></tr>
+      <tr><td style="font-family:inherit;font-size:15px;color:var(--ink);font-weight:600;white-space:normal;direction:rtl">الإجمالي</td><td></td><td class="num" style="font-weight:700;color:var(--forest)">حتى 30,700</td></tr>
+    </table></div>
+    <p class="mock-note" style="text-align:right">الصور على Cloudinary، والإشعارات وشهادة الأمان وCloudflare على الباقات المجانية في البداية. لو الاستخدام كبر، السيرفر أو السقف الشهري للمساعد الذكي ممكن يزيدوا.</p>
+
+    <div class="two">
+      <div class="list-card">
+        <h3>شروط أساسية</h3>
+        <ul>
+          <li><i style="background:var(--mint);color:var(--leaf)">1</i>الشغل محدد بالمتطلبات في الوثيقة دي، وأي ميزة جديدة بتتسعر لوحدها قبل تنفيذها.</li>
+          <li><i style="background:var(--mint);color:var(--leaf)">2</i>جولتين تعديل على التصميم قبل البرمجة.</li>
+          <li><i style="background:var(--mint);color:var(--leaf)">3</i>شهر ضمان بعد الإطلاق لإصلاح الأخطاء مجانًا، والصيانة بعده بعقد شهري منفصل.</li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>التسليم</h3>
+        <ul>
+          <li><i style="background:var(--mint);color:var(--leaf)">4</i>التسليم هو تشغيل المنصة على السيرفر والدومين، ونشر التطبيق على Google Play وApp Store.</li>
+          <li><i style="background:var(--mint);color:var(--leaf)">5</i>الكود المصدري ملك المطوّر ومش جزء من التسليم.</li>
+          <li><i style="background:var(--mint);color:var(--leaf)">6</i>لو بيانات المنتجات أو الردود اتأخرت، الجدول الزمني بيتأخر بنفس المدة.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- PLAN -->
 <section id="plan">
   <div class="wrap">
-    <span class="eyebrow">9 · خطة التنفيذ</span>
+    <span class="eyebrow">10 · خطة التنفيذ</span>
     <h2>الإطلاق في 12 أسبوع، والبيع من الأسبوع 9</h2>
     <p class="lead">الموقع ولوحة التحكم بيشتغلوا الأول عشان البيع يبدأ بدري، والتطبيق والمساعد الذكي بيكملوا بعدهم.</p>
     <div class="gantt">
